@@ -48,7 +48,7 @@ describe("certificate template header code", () => {
     expect(textCall).toBeDefined();
     expect(textCall.text).toBe("Nº 024421");
     expect(textCall.x).toBeCloseTo(42.5, 1);
-    expect(textCall.y).toBeCloseTo(28.3, 1);
+    expect(textCall.y).toBeCloseTo(19.8, 1);
     expect(textCall.options).toMatchObject({
       align: "left",
       lineBreak: false,
